@@ -15,3 +15,9 @@ valkey/valkey:8
 docker.elastic.co/elasticsearch/elasticsearch:8.11.3
 
 nvidia/cuda:12.4.0-base-ubuntu22.04
+
+wechatopenai/weknora-ui:v0.9.1
+wechatopenai/weknora-app:v0.9.1
+wechatopenai/weknora-docreader:v0.9.1
+paradedb/paradedb:v0.25.11-pg17
+redis:7.0-alpine
